@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background: #0f2a2e;
+    color: #ffffff;
+  }
+  
+  .container {
+    max-width: 420px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .header h1 {
+    color: #00e5ff;
+    font-size: 22px;
+  }
+  
+  .header p {
+    font-size: 13px;
+    color: #a6e7ea;
+    margin-top: 8px;
+  }
+  
+  /* Card */
+  .card {
+    background: #173c41;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  }
+  
+  .card h2 {
+    color: #00e5ff;
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+  
+  /* Upload */
+  .upload-box {
+    border: 2px dashed #4dd0e1;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .upload-box .icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+  
+  .upload-box .bold {
+    font-weight: bold;
+  }
+  
+  .upload-box small {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #9adfe0;
+  }
+  
+  .upload-box button {
+    margin-top: 14px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    background: linear-gradient(45deg, #00e5ff, #ff3dff);
+    color: #000;
+  }
+  
+  /* Result */
+  .result {
+    text-align: center;
+  }
+  
+  .result .bot {
+    font-size: 50px;
+  }
+  
+  .result h3 {
+    color: #ff5fa2;
+    margin-top: 8px;
+  }
+  
+  .confidence {
+    margin-top: 6px;
+  }
+  
+  .confidence span {
+    font-weight: bold;
+  }
+  
+  .desc {
+    font-size: 12px;
+    color: #a6e7ea;
+    margin-top: 6px;
+  }
+  
+  /* Details */
+  .details {
+    margin-top: 14px;
+    font-size: 13px;
+  }
+  
+  .details p {
+    margin-bottom: 4px;
+  }
+  
+  .details span {
+    color: #4dd0e1;
+  }
+  
+  /* Contact */
+  .contact {
+    margin-bottom: 14px;
+  }
+  
+  .contact h4 {
+    color: #ff3dff;
+  }
+  
+  .contact p {
+    font-size: 13px;
+  }
+  
+  .phone {
+    color: #9adfe0;
+  }
+  
